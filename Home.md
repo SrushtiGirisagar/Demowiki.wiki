@@ -11,3 +11,5 @@
 |-----|----|-------|
 |1|DC Motor|5|
 |2|Servo Motor|4|
+
+![Conceptual Design 2](http://i2.cdn.turner.com/cnn/dam/assets/140312125126-robot-musicians-horizontal-gallery.jpg)
